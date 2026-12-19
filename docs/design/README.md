@@ -1,5 +1,10 @@
-# Design review documents
+# Design and identity archive
 
+## Approved product identity
+
+- [Approved N.U product mark — canonical SVG](../../assets/icon/approved/NU-product-mark-approved.svg)
 - [N.U Product Mark & Creative Workbench Specification](NU-PRODUCT-MARK-AND-CREATIVE-WORKBENCH-SPEC.md)
 
-Draft assets in this branch are for owner review only. They are not approved production assets.
+The approved SVG is the canonical source for this product and all of its versions. Reuse this exact master asset; do not redraw, recolor, alter proportions, or substitute a different mark without a new explicit owner approval. Platform-specific exports (PNG/ICO and size variants) must be generated from this master and archived alongside their build notes.
+
+The earlier [draft candidate](../../assets/icon/NU-product-mark-draft.svg) is retained as historical review material and is not the canonical production source.
