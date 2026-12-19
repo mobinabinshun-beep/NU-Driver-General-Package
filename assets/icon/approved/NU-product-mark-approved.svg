@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">N.U product module mark — draft</title>
+  <desc id="desc">N.U lettering centered inside one standard geometric hexagon, with a transparent background.</desc>
+  <defs>
+    <linearGradient id="nu-edge" x1="86" y1="112" x2="426" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D85BFF"/>
+      <stop offset=".48" stop-color="#52F5E3"/>
+      <stop offset="1" stop-color="#75FF70"/>
+    </linearGradient>
+    <linearGradient id="nu-type" x1="176" y1="215" x2="340" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDFBFA"/>
+    </linearGradient>
+    <filter id="nu-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.20  0 0 0 0 0.82  0 0 0 0 0.78  0 0 0 .30 0" result="softGlow"/>
+      <feMerge>
+        <feMergeNode in="softGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <path d="M256 54 431 155V357L256 458 81 357V155Z"
+        fill="none" stroke="url(#nu-edge)" stroke-width="12"
+        stroke-linejoin="round" filter="url(#nu-glow)"/>
+  <text x="256" y="291" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="126" font-weight="700" letter-spacing="-5"
+        fill="url(#nu-type)">N.U</text>
+</svg>
