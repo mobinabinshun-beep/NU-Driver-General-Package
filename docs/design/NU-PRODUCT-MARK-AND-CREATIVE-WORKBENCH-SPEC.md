@@ -13,9 +13,11 @@ The product's current role is a browser add-on intended to support a defined com
 
 ## 2. Icon design constraints
 
-- Use exactly one standard, regular geometric hexagon.
-- Place the exact lettering **N.U** at the visual center. Preserve the dot.
-- Do not use a shield silhouette, lock, checkmark, side modules, puzzle-piece cluster, or extra pictograms.
+- Use exactly one standard, regular geometric hexagon as the shared outer frame for this family of independent small N.U modules.
+- Preserve the N.U identity lettering and its dot as the family identifier; the module's own symbol or short identifier may be composed with it inside the hexagon.
+- The hexagon is the fixed family container. Do not replace it with a shield-shaped outer frame, circle, square, or a different silhouette for individual modules.
+- Product-specific pictograms (for example, a shield for a protection module) are permitted only as restrained internal elements, fully contained within the shared hexagon. They must not become a second outer frame or extend beyond the hexagon.
+- Do not add detached side modules, puzzle-piece clusters, or decorative pictograms unrelated to the product's purpose.
 - Keep the background transparent. The mark must work as a standalone foreground glyph.
 - Maintain recognition at small toolbar sizes. Avoid fine details, tiny text, and multiple nested contours.
 - The visual hierarchy is: N.U lettering first, hexagon second, restrained light treatment third.
@@ -30,6 +32,26 @@ The product's current role is a browser add-on intended to support a defined com
 | Lettering | White / cool near-white | High-contrast N.U lettering |
 
 The first draft uses one hexagonal outline with a magenta-to-cyan-to-neon-green gradient and a restrained cyan glow. No background fill is included. Gold is intentionally omitted from the first pass to preserve visual focus.
+
+## 2A. Shared visual system for independent N.U modules
+
+This is a family-wide design rule, not a one-off treatment for the current browser add-on. Small, independent N.U products and modules must follow the same recognizable visual grammar:
+
+1. **Fixed outer container:** one standard geometric hexagon is the shared family frame. Its basic silhouette, proportions, and placement remain consistent across modules.
+2. **N.U family identity:** retain the N.U lettering/dot as the recognizable family signature. A module-specific symbol may be combined with it, but must not erase the N.U identity.
+3. **Purpose-specific inner language:** a module may receive a distinct color palette and a simple pictogram or visual cue that communicates its function. All such additions stay inside the same hexagon.
+4. **No competing silhouettes:** do not redesign the outer frame to match the function. For example, a protection module may use a small shield pictogram inside the hexagon; the hexagon itself remains the outer boundary.
+5. **Controlled variation:** color and internal symbol are variable design tokens; the hexagonal container and family recognition are stable design tokens. Keep the inner composition minimal and legible at toolbar sizes.
+
+### Examples
+
+| Module purpose | Suggested internal treatment | Boundary rule |
+|---|---|---|
+| Healer / recovery module | Green-led palette; a simple healing or recovery cue | Green treatment and cue remain inside the shared hexagon |
+| Protector / protection module | A restrained shield pictogram, using a suitable protective palette | Shield is an inner symbol only; the outer frame remains the standard hexagon |
+| Other independent modules | A purpose-specific color and one clear, simple symbol | No symbol or decorative element may replace or break the hexagonal frame |
+
+These are examples of the system, not final approved artwork for those hypothetical modules. Each module's palette and internal pictogram should be documented against its actual purpose before its icon is approved.
 
 ## 3. Approved canonical asset
 
