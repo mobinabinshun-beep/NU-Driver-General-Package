@@ -1,9 +1,9 @@
 # N.U Product Mark & Creative Workbench — Design Specification
 
-**Status:** Draft for owner visual review  
+**Status:** Owner-approved canonical product mark  
 **Version:** 0.1.0  
 **Default project language:** English  
-**Approval:** Not approved for production use
+**Approval:** Owner approved the exact master SVG supplied in the project conversation; canonical source archived in `assets/icon/approved/NU-product-mark-approved.svg`
 
 ## 1. Product identity
 
@@ -31,11 +31,13 @@ The product's current role is a browser add-on intended to support a defined com
 
 The first draft uses one hexagonal outline with a magenta-to-cyan-to-neon-green gradient and a restrained cyan glow. No background fill is included. Gold is intentionally omitted from the first pass to preserve visual focus.
 
-## 3. Draft asset
+## 3. Approved canonical asset
 
-The file at assets/icon/NU-product-mark-draft.svg is a review candidate only. It is not the production icon and must not be wired into the extension manifest or installer until the owner approves it.
+The owner has approved the exact SVG source supplied for this product. Its verbatim master is archived at `assets/icon/approved/NU-product-mark-approved.svg`. This is the canonical identity asset for this product and all of its versions.
 
-Important production check: SVG text currently uses a system font. Before final packaging, convert the approved N.U lettering to vector paths or render verified PNG/ICO assets to avoid font substitution.
+Do not redraw, recolor, alter proportions, or substitute another mark without a new explicit owner approval. Platform-specific PNG/ICO exports and size variants must be generated from this master and archived with their build notes. The historical review candidate at `assets/icon/NU-product-mark-draft.svg` is retained for traceability and is not the canonical source.
+
+Production packaging still requires technical preparation: SVG text currently uses a system font. Convert the approved N.U lettering to vector paths or create verified raster exports to avoid font substitution, without changing the approved visual design. Test the generated assets at 16, 24, 32, 48, 64, 128 and 256 px on light and dark backgrounds before wiring them into a release package.
 
 ## 4. Small-size acceptance checks
 
@@ -48,15 +50,15 @@ Review at 16, 24, 32, 48, 64, 128 and 256 px on both light and dark browser chro
 
 A draft that fails any of these checks must be simplified before approval.
 
-## 5. Human approval and release gate
+## 5. Asset preparation and release gate
 
-1. Owner reviews the preview and source SVG.
-2. Owner requests changes or explicitly approves the visual direction.
-3. Approved lettering is converted to paths; PNG sizes and ICO are generated.
-4. Assets are tested in the actual extension, installer and Windows shell contexts.
-5. Only then may the production manifest and public package reference the approved icon.
+1. The exact master SVG is owner-approved and archived as the canonical source.
+2. Convert the lettering to paths or generate verified raster exports while preserving the approved design.
+3. Generate required PNG sizes and ICO from the canonical master; archive outputs and build notes.
+4. Test in the actual extension, installer and Windows shell contexts, including light/dark chrome and small-size legibility.
+5. Only after those technical checks may the production manifest and public package reference the generated assets.
 
-No draft asset in this branch is a release asset.
+Owner approval of the design does not by itself mean platform exports have been generated, tested, merged to the default branch, or included in a public release.
 
 ## 6. Creative Workbench — companion module brief
 
